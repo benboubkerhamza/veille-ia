@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(git:*)", "Bash(npm:*)", "Bash(npx:*)", "Bash(node:*)",
+      "Bash(python:*)", "Bash(py:*)", "Bash(pip:*)", "Bash(pytest:*)",
+      "Bash(uvicorn:*)", "Bash(source:*)", "Bash(bash start.sh)", "Bash(./start.sh)",
+      "Bash(ls:*)", "Bash(cat:*)", "Bash(mkdir:*)", "Bash(cd:*)", "Bash(mv:*)",
+      "Bash(cp:*)", "Bash(touch:*)", "Bash(curl http://localhost:*)",
+      "WebSearch", "WebFetch"
+    ],
+    "deny": ["Bash(docker:*)", "Bash(rm -rf /*)", "Bash(rm -rf ~*)"]
+  }
+}
